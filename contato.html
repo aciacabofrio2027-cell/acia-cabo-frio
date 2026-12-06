@@ -73,8 +73,12 @@
     /* =========================================================
        DESIGN ULTRA-MODERNO: VIDRO LÍQUIDO BRANCO & INTER
        ========================================================= */
-    * {
+    *:not(.material-symbols-outlined) {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    }
+
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined' !important;
     }
 
     html, body {
@@ -351,7 +355,7 @@
           Fale com a ACIA Cabo Frio
         </h1>
         <p class="text-sm sm:text-base text-on-surface-variant mt-2 max-w-2xl">
-          Estamos prontos para atender você presencialmente em nossas duas sedes ou através de nossos canais digitais integrados.
+          Estamos prontos para atender você presencialmente em nossas duas sedes ou por meio de nossos canais pela internet.
         </p>
       </div>
     </section>
@@ -375,7 +379,7 @@
 
               <h2 class="font-headline text-xl font-bold text-on-surface">Atendimento Central &amp; Auditório</h2>
               <p class="text-xs sm:text-sm text-on-surface-variant mt-2 leading-relaxed">
-                Central de serviços para empresas, emissão de Certificação Digital, consultas Boa Vista SCPC, plantão de assessoria jurídica e auditório para 80 pessoas.
+                Central de serviços para empresas, emissão de Certificado Eletrônico, consultas de crédito Boa Vista, plantão de orientação jurídica e auditório para 80 pessoas.
               </p>
 
               <div class="space-y-3 mt-6 text-xs text-on-surface-variant">
@@ -389,7 +393,7 @@
                 </div>
                 <div class="flex items-center gap-2.5">
                   <svg class="w-4 h-4 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                  <span><strong>E-mail Oficial:</strong> <a href="mailto:contato@aciacabofrio.com.br" class="hover:text-secondary">contato@aciacabofrio.com.br</a></span>
+                  <span><strong>Correio Eletrônico Oficial:</strong> <a href="mailto:contato@aciacabofrio.com.br" class="hover:text-secondary">contato@aciacabofrio.com.br</a></span>
                 </div>
               </div>
             </div>
@@ -435,8 +439,8 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-semibold text-on-surface mb-1">E-mail</label>
-                <input type="email" required placeholder="maria@email.com" class="w-full px-3 py-2 bg-surface rounded-lg border border-slate-300 text-sm focus:border-secondary outline-none"/>
+                <label class="block text-xs font-semibold text-on-surface mb-1">Correio Eletrônico</label>
+                <input type="email" required placeholder="maria@exemplo.com.br" class="w-full px-3 py-2 bg-surface rounded-lg border border-slate-300 text-sm focus:border-secondary outline-none"/>
               </div>
               <div>
                 <label class="block text-xs font-semibold text-on-surface mb-1">Telefone / WhatsApp</label>
@@ -449,9 +453,9 @@
                 <label class="block text-xs font-semibold text-on-surface mb-1">Departamento / Assunto</label>
                 <select class="w-full px-3 py-2 bg-surface rounded-lg border border-slate-300 text-sm focus:border-secondary outline-none">
                   <option value="atendimento">Atendimento Geral &amp; Parcerias</option>
-                  <option value="certificado">Certificação Digital (Agendamento)</option>
+                  <option value="certificado">Certificado Eletrônico (Agendamento)</option>
                   <option value="unimed">Plano de Saúde Unimed</option>
-                  <option value="scpc">Consulta Boa Vista SCPC</option>
+                  <option value="scpc">Consulta de Crédito Boa Vista</option>
                   <option value="sala">Locação de Sala de Reunião / Auditório</option>
                   <option value="ouvidoria">Ouvidoria e Sugestões</option>
                 </select>
@@ -460,7 +464,7 @@
                 <label class="block text-xs font-semibold text-on-surface mb-1">Unidade de Preferência</label>
                 <select class="w-full px-3 py-2 bg-surface rounded-lg border border-slate-300 text-sm focus:border-secondary outline-none">
                   <option value="centro">Sede Centro</option>
-                  <option value="online">Atendimento 100% Digital</option>
+                  <option value="online">Atendimento 100% pela Internet</option>
                 </select>
               </div>
             </div>
