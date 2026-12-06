@@ -1,0 +1,22 @@
+{
+  "hosting": {
+    "site": "aciacabofrio",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "scripts/**",
+      "PRODUCT.md",
+      "README.md",
+      "**/*.py",
+      "coastal_institutional_premium/**",
+      "guia_turismo_365_dias/**",
+      "hub_do_associado_simulador/**",
+      "observat_rio_econ_mico_calend_rio/**",
+      "portal_acia_ofertas_prime/**"
+    ],
+    "cleanUrls": true
+  }
+}

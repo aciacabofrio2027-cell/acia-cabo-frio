@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="web_standard" name="shell-type"/>
+  <title>ACIA Cabo Frio — Associação Comercial, Industrial e Turística | Desde 1932</title>
+  <meta name="description" content="Portal Oficial da ACIA Cabo Frio. Representando, integrando e impulsionando o comércio, a indústria e o turismo de Cabo Frio há mais de 90 anos. Conheça nossos serviços, indicadores econômicos e polos produtivos."/>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/icone.png"/>
+  <link rel="shortcut icon" type="image/png" href="assets/img/icone.png"/>
+  <link rel="apple-touch-icon" href="assets/img/icone.png"/>
+
+  <!-- Google Fonts: Syne & Hanken Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  
+  <!-- Material Symbols Outlined -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  
+  <style>
+    @layer base {
+      html, body {
+        font-family: "Montserrat", sans-serif;
+      }
+      html, body {
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+      body {
+        overscroll-behavior-y: none;
+      }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+
+    /* Craft Floor Browser Surfaces: Selection, Scrollbar & Focus */
+    ::selection {
+      background-color: #006a61;
+      color: #ffffff;
+    }
+    ::-moz-selection {
+      background-color: #006a61;
+      color: #ffffff;
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 5px;
+      border: 2px solid #0f172a;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #006a61;
+    }
+
+    /* Explicit heading scale steps for accessible typographic hierarchy (>1.25x) */
+    h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); line-height: 1.12; font-weight: 700; }
+    h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); line-height: 1.2; font-weight: 700; }
+    h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); line-height: 1.3; font-weight: 600; }
+    h4 { font-size: 1.125rem; line-height: 1.4; font-weight: 600; }
+    p, li, input, select, textarea { font-size: 1rem; line-height: 1.6; }
+
+    /* Smooth restrained image transitions without tacky AI zooms */
+    .media-frame img {
+      transition: filter 0.3s ease, opacity 0.3s ease;
+    }
+    .media-frame:hover img {
+      filter: brightness(1.04);
+    }
+  </style>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0F172A",
+            "on-primary": "#ffffff",
+            "primary-container": "#1E293B",
+            "on-primary-container": "#94A3B8",
+            "secondary": "#006A61",
+            "secondary-dark": "#004D47",
+            "on-secondary": "#ffffff",
+            "secondary-container": "#CCFBF1",
+            "on-secondary-container": "#0F766E",
+            "accent-gold": "#B45309",
+            "accent-gold-light": "#FEF3C7",
+            "surface": "#F8FAFC",
+            "on-surface": "#0F172A",
+            "surface-subtle": "#F1F5F9",
+            "surface-border": "#E2E8F0",
+            "surface-card": "#FFFFFF",
+            "on-surface-variant": "#475569",
+            "on-surface-muted": "#64748B"
+          },
+          borderRadius: {
+            "DEFAULT": "0.375rem",
+            "md": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "2xl": "1.25rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "headline": ["Montserrat", "sans-serif"],
+            "body": ["Montserrat", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Google Fonts: Inter (Weights 100 to 900) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"/>
+  
+  <style>
+    /* =========================================================
+       DESIGN ULTRA-MODERNO: VIDRO LÍQUIDO BRANCO & INTER
+       ========================================================= */
+    * {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    }
+
+    html, body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+      background-color: #f6f8fc !important;
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(204, 251, 241, 0.45) 0px, transparent 50%),
+        radial-gradient(at 100% 15%, rgba(224, 242, 254, 0.5) 0px, transparent 50%),
+        radial-gradient(at 50% 85%, rgba(241, 245, 249, 0.65) 0px, transparent 50%) !important;
+      background-attachment: fixed !important;
+    }
+
+    /* Barra Superior Translúcida com Forte Efeito Blur (Vidro Líquido) */
+    .glass-header {
+      background: rgba(255, 255, 255, 0.68) !important;
+      backdrop-filter: blur(28px) saturate(190%) !important;
+      -webkit-backdrop-filter: blur(28px) saturate(190%) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.6) !important;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03), inset 0 1px 1.5px 0 #ffffff !important;
+    }
+
+        /* =========================================================
+       BOTÕES BRANCA LIQUID (LIQUID WHITE GLASS) COM EFEITO DE BRILHO
+       ========================================================= */
+    .glass-btn-primary, button.glass-btn-primary, a.glass-btn-primary {
+      position: relative !important;
+      overflow: hidden !important;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(240, 253, 250, 0.92) 100%) !important;
+      backdrop-filter: blur(20px) saturate(200%) !important;
+      -webkit-backdrop-filter: blur(20px) saturate(200%) !important;
+      border: 1.5px solid rgba(13, 148, 136, 0.38) !important;
+      box-shadow: 
+        0 4px 16px -2px rgba(13, 148, 136, 0.22), 
+        0 2px 6px rgba(15, 23, 42, 0.06), 
+        inset 0 1.5px 2px 0 #ffffff,
+        inset 0 -1px 2px 0 rgba(13, 148, 136, 0.12) !important;
+      color: #004d47 !important;
+      font-weight: 700 !important;
+      letter-spacing: -0.01em !important;
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      animation: liquidPulse 4s ease-in-out infinite !important;
+    }
+
+    /* Brilho líquido de varredura contínua (Light Sweep Shimmer) visível sem hover */
+    .glass-btn-primary::after, button.glass-btn-primary::after, a.glass-btn-primary::after {
+      content: '' !important;
+      position: absolute !important;
+      top: 0 !important;
+      left: -150% !important;
+      width: 80% !important;
+      height: 100% !important;
+      background: linear-gradient(
+        90deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.85) 50%, 
+        transparent 100%
+      ) !important;
+      transform: skewX(-25deg) !important;
+      animation: glassLightSweep 4.5s cubic-bezier(0.4, 0, 0.2, 1) infinite !important;
+      pointer-events: none !important;
+    }
+
+    @keyframes glassLightSweep {
+      0%, 45% {
+        left: -150%;
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      80%, 100% {
+        left: 200%;
+        opacity: 0;
+      }
+    }
+
+    @keyframes liquidPulse {
+      0%, 100% {
+        border-color: rgba(13, 148, 136, 0.38);
+        box-shadow: 
+          0 4px 16px -2px rgba(13, 148, 136, 0.2), 
+          0 2px 6px rgba(15, 23, 42, 0.06), 
+          inset 0 1.5px 2px 0 #ffffff;
+      }
+      50% {
+        border-color: rgba(13, 148, 136, 0.65);
+        box-shadow: 
+          0 6px 24px -2px rgba(13, 148, 136, 0.32), 
+          0 2px 8px rgba(15, 23, 42, 0.08), 
+          inset 0 2px 3px 0 #ffffff;
+      }
+    }
+
+    .glass-btn-primary:hover, button.glass-btn-primary:hover, a.glass-btn-primary:hover {
+      background: #ffffff !important;
+      border-color: rgba(13, 148, 136, 0.85) !important;
+      box-shadow: 
+        0 10px 30px -3px rgba(13, 148, 136, 0.38), 
+        0 4px 12px rgba(15, 23, 42, 0.1), 
+        inset 0 2px 3px 0 #ffffff !important;
+      color: #006a61 !important;
+      transform: translateY(-2px) scale(1.015) !important;
+    }
+
+    .glass-btn-primary:active, button.glass-btn-primary:active, a.glass-btn-primary:active {
+      transform: translateY(0) scale(0.99) !important;
+    }
+
+    /* Botão Secundário Branco Cristalino com Presença Nítida */
+    .glass-btn-secondary, button.glass-btn-secondary, a.glass-btn-secondary {
+      position: relative !important;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.8) 100%) !important;
+      backdrop-filter: blur(16px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(16px) saturate(180%) !important;
+      border: 1.5px solid rgba(203, 213, 225, 0.85) !important;
+      box-shadow: 
+        0 4px 16px -2px rgba(15, 23, 42, 0.08), 
+        0 1px 3px rgba(15, 23, 42, 0.04), 
+        inset 0 1.5px 2px 0 #ffffff !important;
+      color: #0f172a !important;
+      font-weight: 600 !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+
+    .glass-btn-secondary:hover, button.glass-btn-secondary:hover, a.glass-btn-secondary:hover {
+      background: #ffffff !important;
+      border-color: rgba(13, 148, 136, 0.55) !important;
+      box-shadow: 
+        0 8px 25px -3px rgba(15, 23, 42, 0.12), 
+        inset 0 2px 2.5px 0 #ffffff !important;
+      color: #006a61 !important;
+      transform: translateY(-2px) scale(1.01) !important;
+    }
+
+    .glass-btn-secondary:active, button.glass-btn-secondary:active, a.glass-btn-secondary:active {
+      transform: translateY(0) scale(0.99) !important;
+    }
+
+    /* Ícones Funcionais Minimalistas */
+    .glass-icon-btn {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.75rem;
+      background: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      color: #334155;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: inset 0 1px 1px #ffffff;
+    }
+    .glass-icon-btn:hover {
+      background: #ffffff;
+      color: #006a61;
+      border-color: #ffffff;
+      transform: translateY(-1px) scale(1.05);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06), inset 0 1px 1.5px #ffffff;
+    }
+    .glass-icon-btn:active {
+      transform: scale(0.95);
+    }
+
+    /* Pílula Flutuante WhatsApp em Vidro Líquido Branco */
+    .glass-float-whatsapp {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.85) 100%) !important;
+      backdrop-filter: blur(24px) saturate(190%) !important;
+      -webkit-backdrop-filter: blur(24px) saturate(190%) !important;
+      border: 1.5px solid #ffffff !important;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12), inset 0 1.5px 2px #ffffff !important;
+      color: #059669 !important;
+      font-weight: 700 !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .glass-float-whatsapp:hover {
+      background: #ffffff !important;
+      transform: translateY(-2px) scale(1.03) !important;
+      box-shadow: 0 16px 36px rgba(5, 150, 105, 0.22), inset 0 2px 3px #ffffff !important;
+      color: #047857 !important;
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased flex flex-col min-h-screen">
+
+  <!-- TOPBAR INSTITUCIONAL -->
+  <!-- CABEÇALHO VIDRO LÍQUIDO (GLASSMORPHISM) -->
+  <!-- CABEÇALHO VIDRO LÍQUIDO (GLASSMORPHISM) -->
+  <header class="fixed top-0 left-0 w-full z-50 glass-header">
+    <div class="h-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between relative">
+      
+      <!-- Lado Esquerdo: Imagem acia-h-mini.png + Navegação Principal Desktop -->
+      <div class="flex items-center gap-5">
+        <a href="index.html" class="flex items-center gap-2 group flex-shrink-0" aria-label="ACIA Cabo Frio - Página Inicial">
+          <img src="assets/img/acia-h-mini.png" alt="ACIA Cabo Frio" class="h-8 sm:h-9 w-auto object-contain transition-transform group-hover:scale-105"/>
+        </a>
+        <nav class="hidden xl:flex items-center gap-1.5" aria-label="Navegação Principal">
+          <a href="index.html" class="px-3 py-1.5 rounded-xl text-xs font-semibold text-teal-800 bg-white/70 border border-white/80 shadow-[inset_0_1px_1px_rgba(255,255,255,0.9)] transition-all">Início</a>
+          <a href="guia-turismo.html" class="px-3 py-1.5 rounded-xl text-xs font-medium text-slate-700/80 hover:text-teal-800 hover:bg-white/45 transition-all">Guia Turismo</a>
+          <a href="observatorio-economico.html" class="px-3 py-1.5 rounded-xl text-xs font-medium text-slate-700/80 hover:text-teal-800 hover:bg-white/45 transition-all">Observatório</a>
+          <a href="ofertas-prime.html" class="px-3 py-1.5 rounded-xl text-xs font-medium text-slate-700/80 hover:text-teal-800 hover:bg-white/45 transition-all">Ofertas Exclusivas</a>
+          <a href="memorial-90-anos.html" class="px-3 py-1.5 rounded-xl text-xs font-medium text-slate-700/80 hover:text-teal-800 hover:bg-white/45 transition-all">Memorial 90+</a>
+          <a href="contato.html" class="px-3 py-1.5 rounded-xl text-xs font-medium text-slate-700/80 hover:text-teal-800 hover:bg-white/45 transition-all">Contato</a>
+        </nav>
+      </div>
+
+      <!-- Lado Direito: Botão Branca Liquid -->
+      <div class="flex items-center gap-3">
+        <a href="ofertas-prime.html" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 glass-btn-primary rounded-xl text-xs sm:text-sm font-semibold transition-all shadow-md flex-shrink-0" title="Cadastre sua empresa no Ofertas Exclusivas">
+          <span>Seu Negócio no Aplicativo de Ofertas</span>
+        </a>
+
+        <!-- Menu Mobile Button (SVG limpo, sem texto ou ligadura) -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu-drawer" aria-label="Alternar Menu de Navegação" class="xl:hidden glass-icon-btn">
+          <svg class="w-5 h-5 text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Drawer Menu Vidro Líquido -->
+    <div id="mobile-menu-drawer" class="hidden xl:hidden bg-white/90 backdrop-blur-2xl border-b border-white/60 px-4 pt-3 pb-6 shadow-2xl transition-all">
+      <div class="flex flex-col gap-1.5">
+        <a href="index.html" class="flex items-center justify-between px-3.5 py-3 rounded-xl bg-white/70 border border-white/80 text-teal-800 font-semibold text-sm shadow-sm">
+          <span>Início</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+        <a href="guia-turismo.html" class="flex items-center justify-between px-3.5 py-3 rounded-xl text-slate-700 hover:bg-white/50 font-medium text-sm transition-all">
+          <span>Guia Turismo</span>
+          <span class="material-symbols-outlined text-sm text-slate-400">arrow_forward</span>
+        </a>
+        <a href="observatorio-economico.html" class="flex items-center justify-between px-3.5 py-3 rounded-xl text-slate-700 hover:bg-white/50 font-medium text-sm transition-all">
+          <span>Observatório</span>
+          <span class="material-symbols-outlined text-sm text-slate-400">arrow_forward</span>
+        </a>
+        <a href="ofertas-prime.html" class="flex items-center justify-between px-3.5 py-3 rounded-xl text-slate-700 hover:bg-white/50 font-medium text-sm transition-all">
+          <span>Ofertas Exclusivas</span>
+          <span class="material-symbols-outlined text-sm text-slate-400">arrow_forward</span>
+        </a>
+        <a href="memorial-90-anos.html" class="flex items-center justify-between px-3.5 py-3 rounded-xl text-slate-700 hover:bg-white/50 font-medium text-sm transition-all">
+          <span>Memorial 90+</span>
+          <span class="material-symbols-outlined text-sm text-slate-400">arrow_forward</span>
+        </a>
+        <a href="contato.html" class="flex items-center justify-between px-3.5 py-3 rounded-xl text-slate-700 hover:bg-white/50 font-medium text-sm transition-all">
+          <span>Contato</span>
+          <span class="material-symbols-outlined text-sm text-slate-400">arrow_forward</span>
+        </a>
+
+        <div class="pt-4 border-t border-white/40 mt-2 flex flex-col gap-3">
+          <!-- Botão Mobile Ofertas Exclusivas -->
+          <a href="ofertas-prime.html" class="w-full text-center py-3 glass-btn-primary rounded-xl text-sm font-semibold transition-all flex items-center justify-center">
+            <span>Seu Negócio no Aplicativo de Ofertas</span>
+          </a>
+          <div class="text-xs text-slate-600 flex items-center justify-between px-1">
+            <span>Sede Centro: (22) 3058-4186</span>
+            <span class="text-teal-700 font-semibold">09h às 18h</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="w-full pt-20 flex-1">
+
+    <!-- HERO SECTION INSTITUCIONAL -->
+    <section class="relative bg-white border-b border-surface-border py-14 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Hero Text -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200/80 text-teal-900 text-xs font-semibold uppercase tracking-wider shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-teal-600 animate-pulse"></span>
+                Fundada em 1932 • 94 Anos
+              </span>
+              <span class="text-xs text-on-surface-muted font-medium">
+                Sede Centro • Atendimento Empresarial
+              </span>
+            </div>
+
+            <h1 class="font-headline text-4xl sm:text-5xl lg:text-6xl font-bold text-primary tracking-tight leading-[1.12]">
+              A força do comércio, indústria e turismo de <span class="text-secondary">Cabo Frio</span>.
+            </h1>
+
+            <p class="text-base sm:text-lg text-on-surface-variant leading-relaxed max-w-2xl">
+              Há quase um século, a Associação Comercial, Industrial e Turística de Cabo Frio une a liderança empresarial, apoia a inovação e protege os interesses da classe produtiva em todo o município.
+            </p>
+
+            <!-- Action buttons -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+              <a href="#servicos" class="inline-flex items-center justify-center gap-2 px-7 py-4 glass-btn-primary text-white rounded-xl text-sm font-semibold transition-all shadow-md">
+                <span class="material-symbols-outlined text-lg">business_center</span>
+                <span>Nossos Serviços Oficiais</span>
+              </a>
+
+              <a href="observatorio-economico.html" class="inline-flex items-center justify-center gap-2 px-6 py-4 glass-btn-secondary rounded-xl text-sm font-semibold transition-all shadow-sm">
+                <span class="material-symbols-outlined text-lg text-secondary">trending_up</span>
+                <span>Acessar Observatório Econômico</span>
+              </a>
+            </div>
+
+            <!-- Ticker Stats Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-surface-border mt-4">
+              <div class="flex flex-col">
+                <span class="font-headline text-3xl font-bold text-primary">1.200+</span>
+                <span class="text-xs text-on-surface-muted font-medium mt-0.5">Empresas Conectadas</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-3xl font-bold text-secondary">94 Anos</span>
+                <span class="text-xs text-on-surface-muted font-medium mt-0.5">De Tradição Cívica</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-3xl font-bold text-primary">4 Polos</span>
+                <span class="text-xs text-on-surface-muted font-medium mt-0.5">Econômicos Ativos</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-3xl font-bold text-amber-700">R$ 2,4M</span>
+                <span class="text-xs text-on-surface-muted font-medium mt-0.5">Economia Anual Gerada</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual: Editorial Showcase -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-slate-100 border border-surface-border media-frame">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0qJ3wc3m8Wp0ubpPq3dvocawteFCsCYJ9qKvcpY_pQNzPdR" alt="Vista aérea de Cabo Frio, Forte São Mateus e Praia do Forte" class="w-full h-full object-cover opacity-90"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/25 to-transparent"></div>
+              
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="inline-block px-2.5 py-0.5 rounded bg-secondary text-white text-[11px] font-bold uppercase tracking-wider mb-1.5">
+                  Cabo Frio 365 Dias
+                </span>
+                <h2 class="font-headline text-xl font-bold leading-snug">Turismo Sustentável e Comércio Forte</h2>
+                <p class="text-xs text-slate-200 mt-1 max-w-sm">Superando os meses de menor movimento por meio de inteligência empresarial, eventos e união setorial.</p>
+              </div>
+            </div>
+
+            <!-- Quick direct navigation links below image (not nested) -->
+            <div class="grid grid-cols-2 gap-3 mt-3">
+              <a href="guia-turismo.html" class="flex items-center gap-2.5 p-3.5 rounded-xl bg-surface-subtle hover:bg-slate-200 transition-colors">
+                <span class="material-symbols-outlined text-secondary text-xl">explore</span>
+                <div>
+                  <span class="text-xs font-bold text-primary block leading-tight">Guia Turismo</span>
+                  <span class="text-[11px] text-on-surface-muted">Roteiros e Gastronomia</span>
+                </div>
+              </a>
+
+              <a href="ofertas-prime.html" class="flex items-center gap-2.5 p-3.5 rounded-xl bg-surface-subtle hover:bg-slate-200 transition-colors">
+                <span class="material-symbols-outlined text-secondary text-xl">local_offer</span>
+                <div>
+                  <span class="text-xs font-bold text-primary block leading-tight">Ofertas Exclusivas</span>
+                  <span class="text-[11px] text-on-surface-muted">Clube de Benefícios</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- OS 4 PORTAIS ESTRATÉGICOS DA ACIA (LAYOUT EDITORIAL INTENCIONAL) -->
+    <section class="py-20 bg-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 pb-6 border-b border-surface-border">
+          <div>
+            <h2 class="font-headline text-3xl sm:text-4xl font-bold text-primary tracking-tight">
+              Os 4 Portais Estratégicos da ACIA
+            </h2>
+            <p class="text-base text-on-surface-variant mt-2 max-w-2xl">
+              Plataformas dedicadas a suprir as demandas fundamentais de empresários, investidores, munícipes e visitantes.
+            </p>
+          </div>
+          <div class="text-xs text-on-surface-muted font-medium">
+            Rede Completa de Apoio ao Empresário
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial Grid: Featured Portal + Tri-card Stack -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          
+          <!-- Portal 1 (Featured Hero Card): Soluções & Serviços Corporativos -->
+          <div class="lg:col-span-6 bg-white rounded-2xl p-8 border border-surface-border shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="material-symbols-outlined text-3xl text-secondary">business_center</span>
+                <span class="text-xs font-bold text-secondary uppercase tracking-wider">Serviços Oficiais</span>
+              </div>
+
+              <h3 class="font-headline text-2xl font-bold text-primary">
+                Soluções &amp; Serviços Empresariais
+              </h3>
+              
+              <p class="text-sm text-on-surface-variant mt-3 leading-relaxed">
+                Estrutura de apoio, proteção de crédito, certificação digital e assistência corporativa para impulsionar e blindar as empresas de Cabo Frio.
+              </p>
+
+              <div class="grid grid-cols-2 gap-3 my-6 pt-4 border-t border-surface-border">
+                <div class="flex items-center gap-2 text-xs text-on-surface-variant">
+                  <span class="material-symbols-outlined text-secondary text-base">check_circle</span>
+                  <span>Certificado Digital Oficial</span>
+                </div>
+                <div class="flex items-center gap-2 text-xs text-on-surface-variant">
+                  <span class="material-symbols-outlined text-secondary text-base">check_circle</span>
+                  <span>Plano de Saúde Corporativo</span>
+                </div>
+                <div class="flex items-center gap-2 text-xs text-on-surface-variant">
+                  <span class="material-symbols-outlined text-secondary text-base">check_circle</span>
+                  <span>Consultas Boa Vista SCPC</span>
+                </div>
+                <div class="flex items-center gap-2 text-xs text-on-surface-variant">
+                  <span class="material-symbols-outlined text-secondary text-base">check_circle</span>
+                  <span>Assessoria Jurídica Semanal</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-6 border-t border-surface-border flex items-center justify-between">
+              <a href="contato.html" class="inline-flex items-center gap-2 px-5 py-2.5 glass-btn-primary rounded-xl text-sm font-semibold transition-all shadow-sm">
+                <span>Central de Atendimento</span>
+                <span class="material-symbols-outlined text-base">arrow_forward</span>
+              </a>
+              <span class="text-xs text-on-surface-muted font-medium">Atendimento Especializado</span>
+            </div>
+          </div>
+
+          <!-- Stack of 3 companion portals -->
+          <div class="lg:col-span-6 flex flex-col gap-4 justify-between">
+            
+            <!-- Portal 2: Guia Turismo 365 -->
+            <div class="bg-white rounded-xl p-6 border border-surface-border shadow-sm hover:border-slate-400 transition-colors flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-3xl text-secondary flex-shrink-0 mt-0.5 sm:mt-0">travel_explore</span>
+                <div>
+                  <h3 class="font-headline text-lg font-bold text-primary">Guia Turismo 365 Dias</h3>
+                  <p class="text-xs text-on-surface-variant mt-1 leading-relaxed max-w-md">
+                    Roteiros turísticos de hospitalidade, polos gastronômicos, hotelaria credenciada e moda praia o ano todo.
+                  </p>
+                </div>
+              </div>
+              <a href="guia-turismo.html" class="inline-flex items-center gap-1 text-xs font-bold text-secondary hover:text-secondary-dark whitespace-nowrap self-end sm:self-center">
+                <span>Explorar Guia</span>
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+              </a>
+            </div>
+
+            <!-- Portal 3: Observatório Econômico -->
+            <div class="bg-white rounded-xl p-6 border border-surface-border shadow-sm hover:border-slate-400 transition-colors flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-3xl text-secondary flex-shrink-0 mt-0.5 sm:mt-0">analytics</span>
+                <div>
+                  <h3 class="font-headline text-lg font-bold text-primary">Observatório Econômico</h3>
+                  <p class="text-xs text-on-surface-variant mt-1 leading-relaxed max-w-md">
+                    Radiografia do município com dados de empregos com carteira assinada, receitas da cidade, fluxo de visitantes e calendário comercial.
+                  </p>
+                </div>
+              </div>
+              <a href="observatorio-economico.html" class="inline-flex items-center gap-1 text-xs font-bold text-secondary hover:text-secondary-dark whitespace-nowrap self-end sm:self-center">
+                <span>Ver Indicadores</span>
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+              </a>
+            </div>
+
+            <!-- Portal 4: Ofertas Exclusivas -->
+            <div class="bg-white rounded-xl p-6 border border-surface-border shadow-sm hover:border-slate-400 transition-colors flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-3xl text-secondary flex-shrink-0 mt-0.5 sm:mt-0">loyalty</span>
+                <div>
+                  <h3 class="font-headline text-lg font-bold text-primary">Portal Ofertas Exclusivas</h3>
+                  <p class="text-xs text-on-surface-variant mt-1 leading-relaxed max-w-md">
+                    Vitrine digital de cupons e benefícios exclusivos ofertados pelo comércio e empresas credenciadas de Cabo Frio.
+                  </p>
+                </div>
+              </div>
+              <a href="ofertas-prime.html" class="inline-flex items-center gap-1 text-xs font-bold text-secondary hover:text-secondary-dark whitespace-nowrap self-end sm:self-center">
+                <span>Resgatar Cupons</span>
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOLUÇÕES E SERVIÇOS EMPRESARIAIS -->
+    <section class="py-20 bg-white border-y border-surface-border" id="servicos">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mb-12">
+          <h2 class="font-headline text-3xl sm:text-4xl font-bold text-primary tracking-tight">
+            Por que mais de 1.200 empresas escolhem a ACIA?
+          </h2>
+          <p class="text-base text-on-surface-variant mt-2">
+            A ACIA oferece apoio institucional e soluções práticas com redução de custos operacionais e proteção jurídica e cadastral para as empresas de Cabo Frio.
+          </p>
+        </div>
+
+        <!-- 3-Column Editorial Grid for Benefícios -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+          
+          <!-- Benefício 1: Certificado Digital -->
+          <div class="flex flex-col justify-between py-2">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="material-symbols-outlined text-secondary text-2xl">badge</span>
+                <span class="text-xs font-bold text-secondary uppercase tracking-wider">Até 45% de Desconto</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary">Certificação Digital ACIA</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Emissão presencial na sede Centro ou por videoconferência. CNPJ Digital, CPF Digital e Nota Fiscal Eletrônica com agilidade e os menores valores da Região dos Lagos.
+              </p>
+            </div>
+            <div class="text-[11px] text-secondary font-semibold pt-4 mt-4 border-t border-surface-border flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              <span>Emissão em até 15 minutos</span>
+            </div>
+          </div>
+
+          <!-- Benefício 2: SCPC / Boa Vista -->
+          <div class="flex flex-col justify-between py-2">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="material-symbols-outlined text-secondary text-2xl">security</span>
+                <span class="text-xs font-bold text-primary uppercase tracking-wider">Proteção de Crédito</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary">Consulta e Cobrança SCPC</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Acesso direto à base Boa Vista SCPC de pessoas físicas e jurídicas. Reduza atrasos nos pagamentos e feche vendas a prazo com total tranquilidade.
+              </p>
+            </div>
+            <div class="text-[11px] text-secondary font-semibold pt-4 mt-4 border-t border-surface-border flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              <span>Consultas instantâneas pela internet</span>
+            </div>
+          </div>
+
+          <!-- Benefício 3: Saúde Empresarial Unimed -->
+          <div class="flex flex-col justify-between py-2">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="material-symbols-outlined text-secondary text-2xl">health_and_safety</span>
+                <span class="text-xs font-bold text-secondary uppercase tracking-wider">Saúde Corporativa</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary">Plano de Saúde Unimed</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Tabela corporativa para sócios, funcionários e dependentes, com ampla rede hospitalar e clínica credenciada em Cabo Frio e região.
+              </p>
+            </div>
+            <div class="text-[11px] text-secondary font-semibold pt-4 mt-4 border-t border-surface-border flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              <span>Economia de até 35% por vida</span>
+            </div>
+          </div>
+
+          <!-- Benefício 4: Assessoria Jurídica -->
+          <div class="flex flex-col justify-between py-2">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="material-symbols-outlined text-secondary text-2xl">gavel</span>
+                <span class="text-xs font-bold text-primary uppercase tracking-wider">Plantão Semanal</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary">Assessoria Jurídica &amp; Tributária</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Orientação especializada em direito trabalhista, comercial e municipal para esclarecer normas fiscais e blindar o seu negócio.
+              </p>
+            </div>
+            <div class="text-[11px] text-secondary font-semibold pt-4 mt-4 border-t border-surface-border flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              <span>Plantão especializado</span>
+            </div>
+          </div>
+
+          <!-- Benefício 5: Coworking & Salas de Reunião -->
+          <div class="flex flex-col justify-between py-2">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="material-symbols-outlined text-secondary text-2xl">meeting_room</span>
+                <span class="text-xs font-bold text-primary uppercase tracking-wider">Sede Centro</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary">Salas de Reunião &amp; Auditório</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Espaços climatizados com equipamentos de projeção e estrutura corporativa na sede Centro.
+              </p>
+            </div>
+            <div class="text-[11px] text-secondary font-semibold pt-4 mt-4 border-t border-surface-border flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              <span>Estrutura completa para reuniões</span>
+            </div>
+          </div>
+
+          <!-- Benefício 6: Capacitação Sebrae/Senac -->
+          <div class="flex flex-col justify-between py-2">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="material-symbols-outlined text-secondary text-2xl">school</span>
+                <span class="text-xs font-bold text-secondary uppercase tracking-wider">ACIA Capacita</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary">Cursos &amp; Consultorias Estratégicas</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Programas contínuos de capacitação para empresários e colaboradores em parceria direta com Sebrae RJ, Senac Fecomércio e FACERJ.
+              </p>
+            </div>
+            <div class="text-[11px] text-secondary font-semibold pt-4 mt-4 border-t border-surface-border flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              <span>Oficinas práticas e rodadas de negócios</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-12 text-center">
+          <a href="contato.html" class="inline-flex items-center gap-2 px-6 py-3 glass-btn-primary rounded-xl text-sm font-semibold transition-all">
+            <span>Fale com a Central de Atendimento</span>
+            <span class="material-symbols-outlined text-base">arrow_forward</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- OS GRANDES POLOS ECONÔMICOS DE CABO FRIO -->
+    <section class="py-20 bg-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 pb-6 border-b border-surface-border">
+          <div>
+            <h2 class="font-headline text-3xl sm:text-4xl font-bold text-primary tracking-tight">
+              Polos de Desenvolvimento Econômico
+            </h2>
+            <p class="text-base text-on-surface-variant mt-2 max-w-2xl">
+              Cabo Frio consolida polos econômicos setoriais que movimentam empregos, atraem visitantes e fortalecem o empreendedorismo local.
+            </p>
+          </div>
+          <a href="guia-turismo.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-secondary hover:text-secondary-dark">
+            <span>Ver Roteiros Turísticos Completos</span>
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          
+          <!-- Polo 1: Rua dos Biquínis -->
+          <div class="flex flex-col justify-between media-frame">
+            <div>
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwsUqLk0R7DWpE_Fa3fpvi7s97qYgS0MOyKxvettrmFLZJ2g" alt="Polo da Moda Praia Rua dos Biquínis" class="w-full h-full object-cover"/>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-teal-900 text-[10px] font-bold uppercase tracking-wider border border-slate-200/80 shadow-sm">
+                  Gamboa
+                </span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary mt-4">Polo Rua dos Biquínis</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                O maior polo a céu aberto de moda praia da América Latina. Mais de 150 lojas fabricantes reconhecidas nacionalmente.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-surface-border flex items-center justify-between text-xs">
+              <span class="text-secondary font-semibold">150+ Lojas</span>
+              <span class="text-on-surface-muted">Moda &amp; Confecção</span>
+            </div>
+          </div>
+
+          <!-- Polo 2: Bairro da Passagem -->
+          <div class="flex flex-col justify-between media-frame">
+            <div>
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQEx7pnnrb8QJZpxIMFkkIVTmMFXv3KeeSgT3X3vHbs8_Cmp" alt="Polo Gastronômico da Passagem" class="w-full h-full object-cover"/>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-teal-900 text-[10px] font-bold uppercase tracking-wider border border-slate-200/80 shadow-sm">
+                  Histórico
+                </span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary mt-4">Polo da Passagem</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Casario colonial do século XVII, gastronomia contemporânea, bistrôs requintados e cultura à beira do Canal do Itajuru.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-surface-border flex items-center justify-between text-xs">
+              <span class="text-secondary font-semibold">45+ Restaurantes</span>
+              <span class="text-on-surface-muted">Alta Gastronomia</span>
+            </div>
+          </div>
+
+          <!-- Polo 3: Centro & Boulevard Canal -->
+          <div class="flex flex-col justify-between media-frame">
+            <div>
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3i3afaEtQiWIaSGrdpuAp3Egr8gqoShWngH3bDW-I_kMv0X" alt="Boulevard Canal e Centro Comercial" class="w-full h-full object-cover"/>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-teal-900 text-[10px] font-bold uppercase tracking-wider border border-slate-200/80 shadow-sm">
+                  Centro Comercial
+                </span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary mt-4">Centro &amp; Boulevard</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Coração financeiro e de varejo, passeios náuticos de escuna, feiras tradicionais e comércio com alto fluxo contínuo.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-surface-border flex items-center justify-between text-xs">
+              <span class="text-secondary font-semibold">500+ Empresas</span>
+              <span class="text-on-surface-muted">Varejo &amp; Náutica</span>
+            </div>
+          </div>
+
+          <!-- Polo 4: 2º Distrito -->
+          <div class="flex flex-col justify-between media-frame">
+            <div>
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUqsWioMXamg3OlTppwEZkWQjgZH0VWak8d0_N1y_txptLku" alt="Polo Comercial do 2º Distrito" class="w-full h-full object-cover"/>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-teal-900 text-[10px] font-bold uppercase tracking-wider border border-slate-200/80 shadow-sm">
+                  2º Distrito
+                </span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary mt-4">Polo Comercial do 2º Distrito</h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Vetor de expansão com comércio ativo, polo agro-comercial, rodovia Amaral Peixoto e integração com a economia municipal.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-surface-border flex items-center justify-between text-xs">
+              <span class="text-secondary font-semibold">Comércio Ativo</span>
+              <span class="text-on-surface-muted">Expansão Regional</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MEMORIAL 90+ ANOS & TRADIÇÃO CÍVICA -->
+    <section class="py-20 bg-white border-b border-surface-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-amber-50 text-amber-900 border border-amber-200 font-semibold text-xs w-max">
+              <span class="material-symbols-outlined text-sm">history_edu</span>
+              <span>1932 – 2026 • 94 Anos de Liderança</span>
+            </div>
+
+            <h2 class="font-headline text-3xl sm:text-4xl font-bold text-primary tracking-tight leading-tight">
+              Uma trajetória entrelaçada ao progresso de Cabo Frio.
+            </h2>
+
+            <p class="text-base text-on-surface-variant leading-relaxed">
+              Fundada em <strong>24 de julho de 1932</strong> por empresários da indústria salineira, da pesca e da navegação lagunar, a Associação Comercial acompanhou todas as transformações econômicas do município.
+            </p>
+
+            <p class="text-sm text-on-surface-variant leading-relaxed">
+              Atuamos na estruturação da moda praia da Gamboa, na valorização do patrimônio da Passagem e no fortalecimento contínuo da livre iniciativa em Cabo Frio.
+            </p>
+
+            <div class="pt-2">
+              <a href="memorial-90-anos.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl glass-btn-primary font-semibold text-sm shadow-md transition-all">
+                <span class="material-symbols-outlined text-base">auto_stories</span>
+                <span>Explorar Memorial Histórico &amp; Diretoria</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="bg-surface p-7 sm:p-8 rounded-2xl border border-surface-border">
+              <h3 class="font-headline text-xl font-bold text-primary mb-6 flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary">timeline</span>
+                <span>Marcos Históricos da Instituição</span>
+              </h3>
+
+              <div class="space-y-6 border-l-2 border-slate-300 pl-5 ml-1">
+                <div class="relative">
+                  <span class="absolute -left-[27px] top-1 w-3.5 h-3.5 rounded-full bg-secondary ring-4 ring-white"></span>
+                  <span class="text-xs font-bold text-secondary">1932</span>
+                  <h4 class="text-sm font-bold text-primary">Fundação Oficial</h4>
+                  <p class="text-xs text-on-surface-variant mt-1">Lideranças da indústria salineira e do comércio marítimo fundam a ACIA para defender os produtores locais.</p>
+                </div>
+
+                <div class="relative">
+                  <span class="absolute -left-[27px] top-1 w-3.5 h-3.5 rounded-full bg-secondary ring-4 ring-white"></span>
+                  <span class="text-xs font-bold text-secondary">1970</span>
+                  <h4 class="text-sm font-bold text-primary">Consolidação do Turismo Moderno</h4>
+                  <p class="text-xs text-on-surface-variant mt-1">Aliança com a hotelaria e poder público para posicionar Cabo Frio como a capital turística da Região dos Lagos.</p>
+                </div>
+
+                <div class="relative">
+                  <span class="absolute -left-[27px] top-1 w-3.5 h-3.5 rounded-full bg-secondary ring-4 ring-white"></span>
+                  <span class="text-xs font-bold text-secondary">1995</span>
+                  <h4 class="text-sm font-bold text-primary">Estruturação da Rua dos Biquínis</h4>
+                  <p class="text-xs text-on-surface-variant mt-1">Apoio formal e organizativo às confecções, originando o maior polo de moda praia da América Latina.</p>
+                </div>
+
+                <div class="relative">
+                  <span class="absolute -left-[27px] top-1 w-3.5 h-3.5 rounded-full bg-teal-600 ring-4 ring-white"></span>
+                  <span class="text-xs font-bold text-teal-700">2020 – 2026</span>
+                  <h4 class="text-sm font-bold text-primary">Inovação Digital &amp; Novos Serviços</h4>
+                  <p class="text-xs text-on-surface-variant mt-1">Ampliação das soluções digitais, lançamento do Observatório Econômico e portal Ofertas Exclusivas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTÍCIAS RECENTES & RADAR EMPRESARIAL -->
+    <section class="py-20 bg-white border-b border-surface-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 pb-6 border-b border-surface-border">
+          <div>
+            <h2 class="font-headline text-3xl sm:text-4xl font-bold text-primary tracking-tight">
+              Radar de Notícias &amp; Comunicados
+            </h2>
+            <p class="text-base text-on-surface-variant mt-2">
+              Fique informado sobre decisões comerciais, campanhas sazonais e ações da classe produtiva.
+            </p>
+          </div>
+          <a href="observatorio-economico.html" class="inline-flex items-center gap-1.5 px-4 py-2 glass-btn-secondary text-xs font-bold rounded-xl transition-all">
+            <span>Acessar Boletins Econômicos</span>
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+          
+          <!-- Notícia 1 -->
+          <article class="flex flex-col justify-between media-frame">
+            <div>
+              <div class="h-52 rounded-xl overflow-hidden bg-slate-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgYZtv7HrCbF7lqn24WyEnumgq1w_6nIEgeKadZx0HgG7tBF" alt="Turismo e comércio em reunião na ACIA" class="w-full h-full object-cover"/>
+              </div>
+              <div class="flex items-center gap-2 mt-4 mb-2">
+                <span class="text-xs font-bold text-secondary uppercase tracking-wider">Economia</span>
+                <span class="text-slate-300">•</span>
+                <span class="text-[11px] text-on-surface-muted">14 de Março de 2025</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary leading-snug">
+                ACIA e Sebrae RJ firmam convênio para capacitação de 300 microempresas locais
+              </h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Programa oferecerá diagnósticos de gestão gratuitos, consultorias em divulgação comercial e oficinas financeiras na sede Centro.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-surface-border mt-4">
+              <a href="contato.html" class="text-xs font-semibold text-secondary hover:text-secondary-dark flex items-center gap-1">
+                <span>Saiba como participar</span>
+                <span class="material-symbols-outlined text-xs">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Notícia 2 -->
+          <article class="flex flex-col justify-between media-frame">
+            <div>
+              <div class="h-52 rounded-xl overflow-hidden bg-slate-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDay30MjQv7ovlCC2ME31_JL2x9UTPUl6pT86Cyw9JzOuOTjw" alt="Desfile e lançamentos do Polo Rua dos Biquínis" class="w-full h-full object-cover"/>
+              </div>
+              <div class="flex items-center gap-2 mt-4 mb-2">
+                <span class="text-xs font-bold text-amber-800 uppercase tracking-wider">Moda Praia</span>
+                <span class="text-slate-300">•</span>
+                <span class="text-[11px] text-on-surface-muted">08 de Março de 2025</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary leading-snug">
+                Polo Rua dos Biquínis lança prévia da Coleção Verão com apoio da ACIA
+              </h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Fabricantes da Gamboa preparam ações integradas de divulgação nacional para impulsionar as vendas e atrair compradores do atacado e varejo.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-surface-border mt-4">
+              <a href="guia-turismo.html" class="text-xs font-semibold text-secondary hover:text-secondary-dark flex items-center gap-1">
+                <span>Conhecer o polo</span>
+                <span class="material-symbols-outlined text-xs">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Notícia 3 -->
+          <article class="flex flex-col justify-between media-frame">
+            <div>
+              <div class="h-52 rounded-xl overflow-hidden bg-slate-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwKl6OryBV8hN_kEl_SwDW4p-AYl5sj14GNoQVUJnktk-bAN" alt="Indicadores econômicos e dados estatísticos" class="w-full h-full object-cover"/>
+              </div>
+              <div class="flex items-center gap-2 mt-4 mb-2">
+                <span class="text-xs font-bold text-primary uppercase tracking-wider">Indicadores</span>
+                <span class="text-slate-300">•</span>
+                <span class="text-[11px] text-on-surface-muted">28 de Fevereiro de 2025</span>
+              </div>
+              <h3 class="font-headline text-lg font-bold text-primary leading-snug">
+                Cabo Frio registra saldo positivo na geração de empregos no setor de serviços
+              </h3>
+              <p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Dados consolidados pelo Observatório Econômico da ACIA apontam alta de 8,4% na admissão formal impulsionada pela hotelaria e gastronomia.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-surface-border mt-4">
+              <a href="observatorio-economico.html" class="text-xs font-semibold text-secondary hover:text-secondary-dark flex items-center gap-1">
+                <span>Baixar relatório completo</span>
+                <span class="material-symbols-outlined text-xs">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NOSSA SEDE OFICIAL -->
+    <section class="py-20 bg-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mb-12">
+          <h2 class="font-headline text-3xl sm:text-4xl font-bold text-primary tracking-tight">
+            Nossa Sede e Atendimento Presencial
+          </h2>
+          <p class="text-base text-on-surface-variant mt-2">
+            Localizada no Centro de Cabo Frio, nossa sede oferece suporte executivo ágil e atendimento presencial completo aos empresários.
+          </p>
+        </div>
+
+        <div class="max-w-2xl bg-white rounded-2xl p-8 sm:p-10 border border-surface-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold text-primary uppercase tracking-wider">
+                Sede Central
+              </span>
+              <span class="text-xs text-secondary font-semibold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Seg. a Sex. 09h às 18h
+              </span>
+            </div>
+
+            <h3 class="font-headline text-2xl font-bold text-primary">Sede Centro Cabo Frio</h3>
+            <p class="text-xs sm:text-sm text-on-surface-variant mt-2 leading-relaxed">
+              Estrutura com auditório para até 80 pessoas, sala de reuniões executiva, guichês de emissão de certificado digital e balcão de atendimento SCPC.
+            </p>
+
+            <div class="space-y-3 mt-6 text-xs sm:text-sm text-on-surface-variant">
+              <div class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-secondary text-lg">location_on</span>
+                <span>Av. Henrique Terra, Centro, Cabo Frio – RJ, CEP 28900-000</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <a href="tel:2230584186" class="hover:text-secondary font-medium">(22) 3058-4186</a>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <svg class="w-4 h-4 text-secondary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                <a href="mailto:contato@aciacabofrio.com.br" class="hover:text-secondary">contato@aciacabofrio.com.br</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-6 border-t border-surface-border mt-8 flex gap-3">
+            <a href="contato.html#centro" class="flex-1 text-center py-3 rounded-xl glass-btn-primary font-semibold text-xs sm:text-sm shadow-md transition-all">
+              Agendar Atendimento Presencial
+            </a>
+            <a href="https://maps.google.com/?q=ACIA+Cabo+Frio" target="_blank" rel="noopener noreferrer" class="px-5 py-3 text-primary hover:text-secondary rounded-lg text-xs sm:text-sm font-semibold hover:bg-slate-100 transition-colors flex items-center justify-center border border-surface-border" aria-label="Ver Sede Centro no Google Maps">
+              <span class="material-symbols-outlined text-lg">map</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FORMULÁRIO DE CONTATO INSTITUCIONAL -->
+    <section class="py-20 bg-white border-b border-surface-border">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-surface rounded-2xl p-8 sm:p-10 border border-surface-border shadow-sm">
+          <div class="text-center mb-8">
+            <h2 class="font-headline text-3xl font-bold text-primary tracking-tight">
+              Fale com a ACIA Cabo Frio
+            </h2>
+            <p class="text-xs sm:text-sm text-on-surface-variant mt-2 max-w-lg mx-auto">
+              Preencha os dados da sua empresa para solicitar atendimento, agendar serviços corporativos ou esclarecer dúvidas institucionais.
+            </p>
+          </div>
+
+          <form id="express-form" onsubmit="handleExpressSubmit(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-primary mb-1">Nome Completo do Responsável</label>
+                <input type="text" required placeholder="Ex: Roberto Silva" class="w-full px-3.5 py-2.5 bg-white text-on-surface rounded-lg border border-slate-300 text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all"/>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-primary mb-1">Nome Fantasia da Empresa</label>
+                <input type="text" required placeholder="Ex: Pousada Sol &amp; Mar" class="w-full px-3.5 py-2.5 bg-white text-on-surface rounded-lg border border-slate-300 text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all"/>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-primary mb-1">WhatsApp / Telefone</label>
+                <input type="tel" required placeholder="(22) 99999-9999" class="w-full px-3.5 py-2.5 bg-white text-on-surface rounded-lg border border-slate-300 text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all"/>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-primary mb-1">E-mail Corporativo</label>
+                <input type="email" required placeholder="contato@empresa.com.br" class="w-full px-3.5 py-2.5 bg-white text-on-surface rounded-lg border border-slate-300 text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all"/>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-primary mb-1">Porte da Empresa</label>
+                <select class="w-full px-3.5 py-2.5 bg-white text-on-surface rounded-lg border border-slate-300 text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all">
+                  <option value="mei">MEI (Microempreendedor)</option>
+                  <option value="me">Microempresa (ME)</option>
+                  <option value="epp">Pequeno Porte (EPP)</option>
+                  <option value="corp">Médio / Grande Porte</option>
+                  <option value="liberal">Profissional Liberal</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-primary mb-1">Principal Interesse</label>
+              <select class="w-full px-3.5 py-2.5 bg-white text-on-surface rounded-lg border border-slate-300 text-sm focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition-all">
+                <option value="geral">Atendimento Geral &amp; Informações</option>
+                <option value="certificado">Certificado Digital com Desconto</option>
+                <option value="unimed">Plano de Saúde Empresarial Unimed</option>
+                <option value="scpc">Consulta SCPC e Recuperação de Crédito</option>
+                <option value="turismo">Divulgação no Guia Turismo 365 e Ofertas Exclusivas</option>
+                <option value="coworking">Uso de Salas de Reunião e Auditório</option>
+              </select>
+            </div>
+
+            <div class="pt-2">
+              <button type="submit" class="w-full py-3.5 glass-btn-primary text-white font-bold text-sm rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-lg">send</span>
+                <span>Solicitar Atendimento ACIA</span>
+              </button>
+            </div>
+            
+            <p id="form-feedback" class="hidden text-center text-xs font-semibold text-teal-900 bg-teal-100 py-3 rounded-lg">
+              Solicitação recebida com sucesso! Em breve entraremos em contato.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER INSTITUCIONAL COMPLETO -->
+  <footer class="w-full bg-white/75 backdrop-blur-2xl border-t border-slate-200/80 text-slate-600 pt-16 pb-10 mt-16 shadow-[0_-4px_30px_rgba(0,0,0,0.02)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="lg:col-span-2 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <img src="assets/img/logo-acia.png" alt="ACIA Cabo Frio" class="h-10 w-auto" onerror="this.src='https://lh3.googleusercontent.com/aida/AEtjO1VdJhhekqvBRl6MKc7M51Q4Dm6mL_JIl-PgOkYxj98N2PWKlQfVhfXwbPbTXtyCLO7NWI7pupmf1z0UBM6qf4irQM4d97RlrJa3k0D3GyfQUSzONRllrAULSfjlFfB7moXuJOGK1t1UmL6Zhdf2G4kLsyYGMki6qjy0LSHPrfzAgSoc7vGqVXVu0AJR-ZtmxsegI8XkBD3vhx9rAu2BomSbQjcgSrXxTIjDOoPVhznhCw'"/>
+            <div>
+              <span class="font-headline font-bold text-lg text-slate-900 block leading-none">ACIA CABO FRIO</span>
+              <span class="text-xs text-slate-500 font-medium">Associação Comercial, Industrial e Turística</span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed max-w-sm">
+            Fundada em 24 de julho de 1932. Representamos os empresários de Cabo Frio na defesa dos interesses da livre iniciativa, gerando desenvolvimento sustentável e fortalecendo os polos comerciais e turísticos do município.
+          </p>
+          <div class="text-xs text-slate-500 font-semibold">
+            <span>CNPJ: 28.849.867/0001-35</span>
+          </div>
+        </div>
+
+        <!-- Col 2: Portais Oficiais -->
+        <div>
+          <h3 class="font-headline text-sm font-bold text-slate-900 uppercase tracking-wider mb-3">Portais Oficiais</h3>
+          <ul class="space-y-2 text-xs">
+            <li><a href="guia-turismo.html" class="text-slate-600 hover:text-teal-700 transition-colors">Guia Turismo 365 Dias</a></li>
+            <li><a href="observatorio-economico.html" class="text-slate-600 hover:text-teal-700 transition-colors">Observatório Econômico</a></li>
+            <li><a href="ofertas-prime.html" class="text-slate-600 hover:text-teal-700 transition-colors">Portal Ofertas Exclusivas</a></li>
+            <li><a href="memorial-90-anos.html" class="text-slate-600 hover:text-teal-700 transition-colors">Memorial 90+ Anos</a></li>
+            <li><a href="contato.html" class="text-slate-600 hover:text-teal-700 transition-colors">Central de Atendimento</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Serviços Empresariais -->
+        <div>
+          <h3 class="font-headline text-sm font-bold text-slate-900 uppercase tracking-wider mb-3">Serviços Oficiais</h3>
+          <ul class="space-y-2 text-xs">
+            <li><a href="contato.html" class="text-slate-600 hover:text-teal-700 transition-colors">Certificado Digital (CPF e CNPJ)</a></li>
+            <li><a href="contato.html" class="text-slate-600 hover:text-teal-700 transition-colors">Consulta Boa Vista SCPC</a></li>
+            <li><a href="contato.html" class="text-slate-600 hover:text-teal-700 transition-colors">Plano Unimed Corporativo</a></li>
+            <li><a href="contato.html" class="text-slate-600 hover:text-teal-700 transition-colors">Assessoria Jurídica Semanal</a></li>
+            <li><a href="contato.html" class="text-slate-600 hover:text-teal-700 transition-colors">Locação de Salas &amp; Auditório</a></li>
+            <li><a href="contato.html" class="text-slate-600 hover:text-teal-700 transition-colors">Capacitação Sebrae &amp; Senac</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contato & Sedes -->
+        <div>
+          <h3 class="font-headline text-sm font-bold text-slate-900 uppercase tracking-wider mb-3">Atendimento</h3>
+          <div class="space-y-2 text-xs text-slate-600">
+            <p><strong class="text-slate-800">Sede Centro:</strong><br/>Av. Henrique Terra, Centro</p>
+            <p class="pt-1"><strong class="text-slate-800">Telefone:</strong><br/><a href="tel:2230584186" class="hover:text-teal-700 transition-colors">(22) 3058-4186</a></p>
+            <p><strong class="text-slate-800">E-mail:</strong><br/><a href="mailto:contato@aciacabofrio.com.br" class="hover:text-teal-700 transition-colors">contato@aciacabofrio.com.br</a></p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-8 border-t border-slate-200/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>
+          &copy; 1932 – 2026 ACIA Cabo Frio. Todos os direitos reservados.
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="memorial-90-anos.html" class="hover:text-teal-700 transition-colors">Estatuto Social</a>
+          <span>•</span>
+          <a href="contato.html" class="hover:text-teal-700 transition-colors">Ouvidoria</a>
+          <span>•</span>
+          <a href="contato.html" class="hover:text-teal-700 transition-colors">Privacidade &amp; Proteção de Dados</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Interactivity Scripts -->
+  <script>
+    // Mobile Drawer Toggle with ARIA handling
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-menu-drawer');
+    const mobileIcon = document.getElementById('mobile-menu-icon');
+
+    if (mobileBtn && mobileDrawer) {
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileDrawer.classList.contains('hidden');
+        if (isHidden) {
+          mobileDrawer.classList.remove('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'true');
+          mobileIcon.textContent = 'close';
+        } else {
+          mobileDrawer.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+          mobileIcon.textContent = 'menu';
+        }
+      });
+    }
+
+    // Express Form Submit
+    function handleExpressSubmit(e) {
+      e.preventDefault();
+      const feedback = document.getElementById('form-feedback');
+      if (feedback) {
+        feedback.classList.remove('hidden');
+        e.target.reset();
+        setTimeout(() => {
+          feedback.classList.add('hidden');
+        }, 5000);
+      }
+    }
+  </script>
+
+  <!-- Floating WhatsApp Action -->
+  <a class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 px-5 py-3 glass-float-whatsapp rounded-full shadow-lg" href="https://wa.me/552230584186?text=Ol%C3%A1,%20gostaria%20de%20falar%20com%20a%20ACIA%20Cabo%20Frio" rel="noopener noreferrer" target="_blank" aria-label="Atendimento WhatsApp ACIA">
+    <svg class="w-5 h-5 text-emerald-600" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+    </svg>
+    <span class="font-semibold text-sm text-slate-800">Atendimento ACIA</span>
+  </a>
+
+  <!-- Firebase App & Analytics SDK -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-analytics.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAZoTZDgj2UkHxVFXt4Z0NytKFfVTYeVx8",
+      authDomain: "acia-cabo-frio.firebaseapp.com",
+      projectId: "acia-cabo-frio",
+      storageBucket: "acia-cabo-frio.firebasestorage.app",
+      messagingSenderId: "800399846518",
+      appId: "1:800399846518:web:dae2bbbe0eea03581bc357",
+      measurementId: "G-FFF391V3JD"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
+
+</body>
+</html>
