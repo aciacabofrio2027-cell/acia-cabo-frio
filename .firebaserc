@@ -1,14 +1,5 @@
 {
   "projects": {
     "default": "acia-cabo-frio"
-  },
-  "targets": {
-    "acia-cabo-frio": {
-      "hosting": {
-        "aciacabofrio": [
-          "aciacabofrio"
-        ]
-      }
-    }
   }
 }

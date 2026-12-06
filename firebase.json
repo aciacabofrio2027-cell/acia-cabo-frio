@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "aciacabofrio",
+    "site": "acia-cabo-frio",
     "public": ".",
     "ignore": [
       "firebase.json",
